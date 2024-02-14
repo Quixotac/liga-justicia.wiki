@@ -1,5 +1,5 @@
 # Acciones
-1.- Primera acción
-2.- Segunda acción
+1. Primera acción
+2. Segunda acción
 ....
 ...
